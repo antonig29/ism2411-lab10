@@ -39,3 +39,21 @@ print("Count:", count)
 print("Average:", total / count)
 print("Best:", max(sales))
 print("Worst:", min(sales))
+
+#Exercise 7: Accumulator pattern
+prices = [9.99, 14.99, 4.99, 24.99, 1.99]
+discounted = []
+for price in prices:
+    discounted.append(round(price * 0.9, 2))
+print(prices)
+print(discounted)
+
+#Exercise 8: Filters above threshold
+sales = [340, 127, 589, 204, 467, 88, 731, 315, 62, 490]
+high_sales = []
+for s in sales:
+    if s > 300:
+        high_sales.append(s)
+print(high_sales)
+print("Count:", len(high_sales))
+print("Avg:", round(sum(high_sales) / len(high_sales), 2))
