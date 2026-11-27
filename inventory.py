@@ -1,3 +1,14 @@
+#Reflection
+#1) The most surprising thing about lists was negative indexing. I didn't expect
+# inventory[-1] to give me the last item without knowing how long the list was.
+
+#2) In my calculus class i had to plug many x-values into a function and find the
+# biggest and smallest results. In Excel i would copy formulas down a column but in
+# Python I can put the values in one list and use max() and min().
+
+
+
+
 #Exercise 1: Build the list
 inventory = ["pen", "notebook", "stapler", "tape", "marker"]
 print(inventory)
