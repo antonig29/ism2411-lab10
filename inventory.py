@@ -7,3 +7,16 @@ print(len(inventory))
 print(inventory[0])
 print(inventory[-1])
 print(inventory[len(inventory) // 2])
+
+#Exercise 3: Slicing
+print(inventory[:3])
+print(inventory[-2:])
+print(inventory[::2])
+
+#Exercise 4: Modify
+inventory.append("envelope")
+print(inventory)
+inventory.remove("tape")
+print(inventory)
+inventory.sort()
+print(inventory)
